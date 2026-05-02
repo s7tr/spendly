@@ -1,0 +1,10 @@
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[user]
+	name = s7tr
+	email = 34002139+s7tr@users.noreply.github.com
+[core]
+	editor = \"C:\\Users\\saura\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\code\" --wait
